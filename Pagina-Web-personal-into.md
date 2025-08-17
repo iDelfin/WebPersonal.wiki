@@ -9,6 +9,6 @@ Bienvenidos a la pagina personal/portafolio de Iván Delfín, en este documento 
 
 ## Indice
 
-#### [1. Estructura](https://github.com/iDelfin/WebPersonal/wiki/Programas-externos)
-#### 2. Programas externos
+#### 1. Estructura
+#### [2. Programas externos](https://github.com/iDelfin/WebPersonal/wiki/Programas-externos)
 #### 3. API
